@@ -3,585 +3,111 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>QuickFrame Ads: ready-to-post photo ads for UK online shops</title>
-  <meta name="description" content="QuickFrame Ads is a new UK studio making ready-to-post photo ads for small online shops. Get a free test ad for one product, then two finished ads for £75 if you like it.">
+  <title>QuickFrame Ads — Product photography concepts &amp; motion ads</title>
+  <meta name="description" content="QuickFrame Ads is a UK studio making ready-to-post photo ads for small online shops. Get a free test ad for one product, then two finished ads for £75 if you like it.">
   <meta name="theme-color" content="#FC4F00">
   <link rel="icon" href="qf-logo-64.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Rethink+Sans:wght@700&display=swap">
-  <style>
-:root {
-  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
-  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
-  --text-display: clamp(2.75rem, 4vw + 1rem, 5rem);
-  --text-section: clamp(2rem, 2.2vw + 1rem, 3.25rem); --text-title: clamp(1.25rem, 0.6vw + 1rem, 1.5rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
-  --text-price: clamp(3.5rem, 4vw + 1.5rem, 5.5rem);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 480ms;
-  --color-error: #B3261E; --color-success: #1E7A46;
-  --container: 1360px; --gutter: 64px; --gap-columns: 24px; --section-gap-s: 96px; --section-gap: 128px;
-  --z-sticky-nav: 300; --z-modal: 400;
-
-  /* Bright studio orange: the QF logo orange (#FC4F00) leads, on a warm white */
-  --color-paper: #FFF6EF;          /* warm white page */
-  --color-paper-2: #FFE7D6;        /* peach wash */
-  --color-paper-3: #FFF0E5;
-  --color-orange: #FC4F00;         /* logo orange */
-  --color-orange-light: #FF7A2E;
-  --color-orange-soft: #FFB07A;
-  --color-ink: #1A0F0A;            /* near-black text */
-  --color-ink-2: #3D2C24;
-  --color-muted: #5A4A42;
-  --color-rule: rgba(26, 15, 10, 0.12);
-  --color-accent-text: #B33A00;    /* orange as text on light */
-  --color-on-ink: #FFFFFF;
-  --color-field: #FFFFFF;
-  --color-focus: #1A0F0A;
-  --color-accent: #FC4F00;
-  --color-focus-on-light: #B33A00;
-
-  /* Liquid glass */
-  --glass-bg: rgba(255, 255, 255, 0.42);
-  --glass-bg-strong: rgba(255, 255, 255, 0.72);
-  --glass-on-orange: rgba(255, 255, 255, 0.2);
-  --glass-border: rgba(255, 255, 255, 0.7);
-  --glass-edge: rgba(255, 255, 255, 0.45);
-  --glass-blur: blur(22px) saturate(170%);
-  --glass-shadow: 0 1px 0 rgba(255, 255, 255, 0.75) inset, 0 -1px 0 rgba(26, 15, 10, 0.04) inset, 0 20px 50px -24px rgba(120, 40, 0, 0.35);
-  --glass-fallback: rgba(255, 247, 241, 0.94);
-  --glass-solid: rgba(255, 255, 255, 0.9);
-  --glass-shadow-raised: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 16px 40px -16px rgba(120, 40, 0, 0.35);
-  --spot-light: rgba(255, 255, 255, 0.75);
-  --color-accent-ink: #1A0F0A;
-  --wash-orange-1: rgba(252, 79, 0, 0.16);
-  --wash-orange-2: rgba(255, 122, 46, 0.14);
-  --white-30: rgba(255, 255, 255, 0.3);
-  --white-45: rgba(255, 255, 255, 0.45);
-  --orange-80: rgba(252, 79, 0, 0.8);
-  --ink-70: rgba(26, 15, 10, 0.7);
-  --white-28: rgba(255, 255, 255, 0.28);
-  --peach-55: rgba(255, 176, 122, 0.55);
-  --color-orange-deep: #F24400;
-  --white-40: rgba(255, 255, 255, 0.4);
-  --orange-shadow: rgba(200, 60, 0, 0.6);
-  --orange-12: rgba(252, 79, 0, 0.12);
-  --orange-35: rgba(252, 79, 0, 0.35);
-  --image-shadow: rgba(90, 30, 0, 0.45);
-  --orange-15: rgba(252, 79, 0, 0.15);
-  --white-25: rgba(255, 255, 255, 0.25);
-  --ink-18: rgba(26, 15, 10, 0.18);
-
-  --font-display: "Rethink Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
-
-  --radius-xl: 32px; --radius-card: 24px; --radius-control: 999px; --radius-field: 14px;
-  --tracking-display: -0.03em;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html, body { overflow-x: clip; }
-html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
-body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
-::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
-:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
-h1, h2, h3 { margin: 0; font-family: var(--font-display); font-synthesis: none; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
-p { margin: 0; text-wrap: pretty; }
-p:not([class]) { max-width: 65ch; }
-img, video { max-width: 100%; height: auto; display: block; }
-svg { display: block; }
-[hidden] { display: none !important; }
-button, input, select, textarea { font: inherit; }
-.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
-.num, .figure, td.num { font-variant-numeric: tabular-nums; }
-.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
-[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
-[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
-@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
-@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
-@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
-
-/* Hallmark · shape: orange stage to glass panels (orange hero panel, glass steps, glass proof sheet, glass price, glass about, orange request) · genre: modern-minimal · theme: custom · job: hire · idea: "the free mockup on a bright studio-orange stage, with every panel a sheet of glass over the logo's orange" · vibe: "bright, clean, modern orange studio"
- * paper: #FFF6EF · accent: #FC4F00 (the QF logo orange) · display: Rethink Sans · body: Figtree · hero: rounded orange panel, text left, ad in a glass frame right · nav: floating glass bar · footer: light, wordmark, contact, privacy · imagery: the owner's concept mockups · signature: the ad in a glass frame on the orange panel
- * axes: light/grotesk-sans/chromatic-orange · posture: committed, the logo orange carries the hero, price and request panels by the owner's request; ink text on orange for contrast · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: S, glass panels are a current trend; anchored by the logo orange, the real ad proofs and the plain free-first offer */
-/* Hallmark · waive 29 · two fixed soft orange washes behind the glass panels · the owner asked for liquid glass panels, which need colour behind them to read as glass */
-/* Hallmark · waive 23 · the orange hero and request panels exceed the accent budget · the owner asked for the site to look more orange */
-/* Hallmark · answered F4 · two button inks: orange on light grounds, near-black on the orange panels where an orange button would vanish */
-/* Hallmark · answered F24 · the hairline is the liquid-glass edge highlight the owner asked for, not a card border */
-/* Hallmark · waive 11 · the concept ads and hero frame tilt with the pointer · the owner asked for the effects in their reference video, and the tilt shows the ads off like printed proofs */
-/* Hallmark · dismissed 58 · the request form window holds four labelled fields, their hints and the privacy line the owner asked for */
-
-/* ---------- Page ---------- */
-html { scroll-behavior: smooth; scroll-padding-top: 112px; }
-body {
-  background-color: var(--color-paper);
-  background-image:
-    radial-gradient(60rem 40rem at 95% 30%, var(--wash-orange-1), transparent 70%),
-    radial-gradient(50rem 36rem at 0% 70%, var(--wash-orange-2), transparent 70%);
-}
-.display, .section-title { font-family: var(--font-display); font-weight: 700; letter-spacing: var(--tracking-display); line-height: 1.04; }
-.section-title { font-size: var(--text-section); max-width: 20ch; }
-strong { font-weight: 600; }
-li, figcaption, dd { text-wrap: pretty; }
-
-.skip { position: absolute; left: var(--space-md); top: -120px; z-index: var(--z-modal); padding: var(--space-xs) var(--space-md); background: var(--color-field); color: var(--color-ink); border-radius: var(--radius-field); }
-.skip:focus-visible { top: var(--space-md); }
-
-/* ---------- Liquid glass ---------- */
-.glass {
-  background: var(--glass-bg);
-  border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-shadow);
-  -webkit-backdrop-filter: var(--glass-blur);
-  backdrop-filter: var(--glass-blur);
-}
-.glass--on-orange { background: var(--glass-on-orange); border-color: var(--glass-edge); }
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .glass { background: var(--glass-fallback); }
-  .glass--on-orange { background: var(--white-30); }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .glass { background: var(--glass-fallback); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
-
-/* ---------- Buttons: pill, one shape, two inks ---------- */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
-  padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-control);
-  background: var(--color-orange); color: var(--color-ink);
-  font-family: var(--font-body); font-weight: 600; font-size: var(--text-md); line-height: 1;
-  text-decoration: none; white-space: nowrap; cursor: pointer;
-  box-shadow: 0 1px 0 var(--white-45) inset, 0 8px 20px -10px var(--orange-80);
-  transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), translate var(--dur-short) var(--ease-out);
-}
-.btn:hover { background: var(--color-orange-light); transform: translateY(-1px); }
-.btn:active { transform: translateY(0) scale(0.98); }
-.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
-.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
-.btn--dark { background: var(--color-ink); color: var(--color-on-ink); box-shadow: 0 10px 24px -12px var(--ink-70); }
-.btn--dark:hover { background: var(--color-ink-2); }
-.btn--small { min-height: 44px; padding: 0 var(--space-md); font-size: var(--text-sm); }
-.btn--block { width: 100%; }
-
-/* ---------- Nav: floating glass bar ---------- */
-.nav { position: sticky; top: var(--space-sm); z-index: var(--z-sticky-nav); padding-inline: var(--gutter); margin-top: var(--space-sm); }
-.nav__bar { max-width: var(--container); margin-inline: auto; display: flex; align-items: center; gap: var(--space-xl); min-height: 64px; padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-lg); border-radius: var(--radius-control); background: var(--glass-bg-strong); }
-.nav nav { margin-left: auto; }
-.nav__links { display: flex; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
-.nav__links a { color: var(--color-ink-2); text-decoration: none; font-size: var(--text-sm); font-weight: 600; padding: var(--space-xs) 0; }
-.nav__links a:hover { color: var(--color-accent-text); }
-.wordmark { display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--color-ink); text-decoration: none; font-family: var(--font-display); font-weight: 700; font-size: var(--text-lg); letter-spacing: -0.02em; white-space: nowrap; }
-.wordmark img { width: 28px; height: 28px; }
-a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset: 3px; border-radius: 6px; }
-
-/* ---------- Hero: the orange stage ---------- */
-.hero { padding-top: var(--space-lg); }
-.hero__panel {
-  position: relative; overflow: hidden;
-  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: center;
-  min-height: min(720px, calc(100svh - 120px)); padding: var(--space-2xl) var(--space-2xl);
-  border-radius: var(--radius-xl); color: var(--color-ink);
-  background:
-    radial-gradient(40rem 30rem at 85% 15%, var(--white-28), transparent 60%),
-    radial-gradient(36rem 28rem at 10% 110%, var(--peach-55), transparent 65%),
-    linear-gradient(135deg, var(--color-orange-light) 0%, var(--color-orange) 55%, var(--color-orange-deep) 100%);
-  box-shadow: 0 1px 0 var(--white-40) inset, 0 40px 80px -40px var(--orange-shadow);
-}
-.hero__text { grid-column: 1 / span 7; position: relative; }
-.hero .display { font-size: var(--text-display); max-width: 12ch; }
-.hero__lede { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.45; max-width: 42ch; color: var(--color-ink); }
-.hero__actions { margin-top: var(--space-xl); }
-.hero__note { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-ink); }
-.hero__figure { grid-column: 8 / span 5; margin: 0; justify-self: end; width: min(100%, 440px); position: relative; }
-.hero__frame { position: relative; padding: var(--space-sm); border-radius: var(--radius-card); }
-.hero__figure figcaption { margin-top: var(--space-sm); font-size: var(--text-xs); color: var(--color-ink); text-align: right; }
-.ad { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; }
-.chip { position: absolute; margin: 0; padding: var(--space-xs) var(--space-md); border-radius: var(--radius-control); font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); background: var(--glass-bg-strong); white-space: nowrap; }
-.chip--top { top: var(--space-xl); left: calc(-1 * var(--space-xl)); }
-.chip--bottom { bottom: var(--space-2xl); right: calc(-1 * var(--space-lg)); }
-
-@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-.hero__text, .hero__figure { animation: rise var(--dur-long) var(--ease-out) both; }
-.hero__figure { animation-delay: 100ms; }
-@media (prefers-reduced-motion: reduce) { .hero__text, .hero__figure { animation: none; } .btn:hover { transform: none; } html { scroll-behavior: auto; } }
-
-/* ---------- Steps: three glass cards ---------- */
-.steps { padding-block: var(--section-gap) var(--section-gap-s); }
-.steps .section-title { max-width: 18ch; }
-.steps__list { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
-.step { padding: var(--space-xl); border-radius: var(--radius-card); display: flex; flex-direction: column; }
-.step:nth-child(3) { background: var(--orange-12); border-color: var(--orange-35); }
-.step__num { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--color-orange); color: var(--color-ink); font-family: var(--font-display); font-weight: 700; font-size: var(--text-lg); }
-.step__title { margin-top: var(--space-xl); font-family: var(--font-display); font-weight: 700; font-size: var(--text-title); line-height: 1.2; letter-spacing: -0.02em; }
-.step__sub { margin-top: var(--space-xs); color: var(--color-muted); }
-
-/* ---------- Concepts: the proof sheet ---------- */
-.concepts { padding-block: var(--section-gap-s); }
-.concepts__panel { padding: var(--space-2xl); border-radius: var(--radius-xl); }
-.concepts__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; }
-.concepts__head .section-title { grid-column: 1 / span 7; }
-.concepts__lede { grid-column: 8 / span 5; color: var(--color-muted); max-width: 44ch; }
-.concepts__grid { margin-top: var(--space-2xl); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: end; }
-.concept { margin: 0; }
-.concept--lead { grid-column: 1 / span 6; }
-.concept:nth-child(2) { grid-column: 7 / span 3; }
-.concept:nth-child(3) { grid-column: 10 / span 3; }
-.concept .ad { box-shadow: 0 24px 40px -24px var(--image-shadow); }
-.concept figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
-.concept figcaption strong { color: var(--color-ink); }
-
-/* ---------- Pack ---------- */
-.pack { padding-block: var(--section-gap) var(--section-gap-s); }
-.pack__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: stretch; }
-.pack__main { grid-column: 1 / span 8; padding: var(--space-2xl); border-radius: var(--radius-xl); }
-.pack__main .section-title { max-width: 18ch; }
-.pack__list { margin: var(--space-xl) 0 0; padding: 0; list-style: none; font-size: var(--text-lg); }
-.pack__list li { position: relative; padding: var(--space-sm) 0 var(--space-sm) var(--space-xl); border-top: 1px solid var(--color-rule); }
-.pack__list li::before { content: ""; position: absolute; left: 0; top: 0.95em; width: 18px; height: 18px; border-radius: 50%; background: var(--color-orange); box-shadow: 0 0 0 4px var(--orange-15); }
-.pack__price {
-  grid-column: 9 / span 4; padding: var(--space-2xl) var(--space-xl); border-radius: var(--radius-xl); color: var(--color-ink);
-  display: flex; flex-direction: column; justify-content: center;
-  background: radial-gradient(24rem 18rem at 80% 0%, var(--white-30), transparent 60%), linear-gradient(160deg, var(--color-orange-light), var(--color-orange));
-  box-shadow: 0 1px 0 var(--white-40) inset, 0 30px 60px -30px var(--orange-shadow);
-}
-.price { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-xs) var(--space-sm); margin: 0; }
-.price__figure { font-variant-numeric: tabular-nums; font-family: var(--font-display); font-weight: 700; font-size: var(--text-price); line-height: 1; letter-spacing: var(--tracking-display); }
-.price__unit { font-size: var(--text-lg); color: var(--color-ink); }
-.pack__terms { margin-top: var(--space-md); color: var(--color-ink); }
-.pack__price .btn { margin-top: var(--space-xl); align-self: flex-start; }
-
-/* ---------- About us ---------- */
-.about { padding-block: var(--section-gap) var(--section-gap-s); }
-.about__panel { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); padding: var(--space-2xl); border-radius: var(--radius-xl); }
-.about__panel .section-title { grid-column: 1 / span 4; }
-.about__body { grid-column: 5 / span 8; }
-.about__body p + p { margin-top: var(--space-md); }
-.about__lead { font-family: var(--font-display); font-weight: 700; font-size: var(--text-xl); line-height: 1.3; letter-spacing: -0.015em; max-width: 34ch; }
-.about__body p:not(.about__lead) { font-size: var(--text-lg); color: var(--color-ink-2); max-width: 58ch; }
-.about__contact a { color: var(--color-accent-text); font-weight: 600; white-space: nowrap; }
-
-/* ---------- Request: orange stage again ---------- */
-.request { padding-block: var(--section-gap-s) var(--section-gap); }
-.request__panel {
-  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: start;
-  padding: var(--space-2xl); border-radius: var(--radius-xl); color: var(--color-ink);
-  background:
-    radial-gradient(40rem 30rem at 0% 0%, var(--white-25), transparent 60%),
-    linear-gradient(150deg, var(--color-orange-light) 0%, var(--color-orange) 70%);
-  box-shadow: 0 1px 0 var(--white-40) inset, 0 40px 80px -40px var(--orange-shadow);
-}
-.request__intro { grid-column: 1 / span 5; }
-.request__intro .section-title { max-width: 12ch; }
-.assure { list-style: none; margin: var(--space-xl) 0 0; padding: 0; }
-.assure li { position: relative; padding: var(--space-sm) 0 var(--space-sm) var(--space-xl); font-size: var(--text-lg); border-top: 1px solid var(--ink-18); }
-.assure li::before { content: ""; position: absolute; left: 0; top: 1.05em; width: 16px; height: 8px; border-left: 2.5px solid var(--color-ink); border-bottom: 2.5px solid var(--color-ink); transform: rotate(-45deg); }
-
-.form { grid-column: 7 / span 6; padding: var(--space-xl); border-radius: var(--radius-card); background: var(--glass-solid); }
-.field + .field { margin-top: var(--space-lg); }
-.field label { display: flex; align-items: baseline; gap: var(--space-xs); font-weight: 600; margin-bottom: var(--space-xs); }
-.req, .opt { font-weight: 400; font-size: var(--text-xs); color: var(--color-muted); }
-.field input, .field textarea {
-  width: 100%; min-height: 48px; padding: var(--space-sm) var(--space-md);
-  background: var(--color-field); color: var(--color-ink);
-  border: 1px solid var(--color-muted); border-radius: var(--radius-field);
-  transition: border-color var(--dur-micro) var(--ease-out);
-}
-.field textarea { resize: vertical; min-height: 96px; line-height: 1.5; }
-.field input:hover, .field textarea:hover { border-color: var(--color-ink-2); }
-.field input:focus-visible, .field textarea:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset: 2px; border-color: var(--color-ink); }
-.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: var(--color-error); }
-.field input:disabled, .field textarea:disabled { opacity: 0.6; cursor: not-allowed; }
-.field__hint { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
-.field__error { margin-top: var(--space-xs); font-size: var(--text-sm); font-weight: 600; color: var(--color-error); }
-.form .btn { margin-top: var(--space-xl); }
-.form .btn:focus-visible { outline-color: var(--color-focus-on-light); }
-.form__privacy { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
-.form__status:empty { display: none; }
-.form__status { margin-top: var(--space-lg); padding: var(--space-md); border-radius: var(--radius-field); background: var(--color-paper-2); color: var(--color-ink); }
-.form__status:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset: 2px; }
-.form__status p + p { margin-top: var(--space-xs); }
-.form__status .muted { color: var(--color-muted); font-size: var(--text-sm); }
-
-/* ---------- Footer ---------- */
-.footer { padding-block: var(--space-xl) var(--space-2xl); font-size: var(--text-sm); color: var(--color-muted); }
-.footer__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); row-gap: var(--space-lg); align-items: start; }
-.footer .wordmark { grid-column: 1 / span 4; }
-.footer__grid > p:nth-of-type(1) { grid-column: 5 / span 3; }
-.footer__grid > p:nth-of-type(2) { grid-column: 8 / span 5; }
-.footer a:not(.wordmark) { color: var(--color-ink); font-weight: 600; white-space: nowrap; }
-.footer strong { color: var(--color-ink); }
-.footer__legal { grid-column: 1 / -1; padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); }
-
-/* ---------- Tablet ---------- */
-@media (max-width: 60rem) {
-  .hero__panel { min-height: 0; padding: var(--space-xl); row-gap: var(--space-2xl); }
-  .hero__text, .hero__figure { grid-column: 1 / -1; }
-  .hero__figure { justify-self: center; width: min(100%, 420px); }
-  .chip--top { left: calc(-1 * var(--space-sm)); }
-  .chip--bottom { right: calc(-1 * var(--space-sm)); }
-  .steps__list { grid-template-columns: minmax(0, 1fr); }
-  .concepts__panel, .pack__main, .about__panel, .request__panel { padding: var(--space-xl); }
-  .concepts__head .section-title, .concepts__lede, .about__panel .section-title, .about__body, .request__intro, .form, .pack__main, .pack__price { grid-column: 1 / -1; }
-  .concepts__lede, .about__body, .form { margin-top: var(--space-lg); }
-  .concept--lead { grid-column: 1 / -1; }
-  .concept:nth-child(2) { grid-column: 1 / span 6; margin-top: var(--space-xl); }
-  .concept:nth-child(3) { grid-column: 7 / span 6; margin-top: var(--space-xl); }
-  .footer .wordmark, .footer__grid > p:nth-of-type(1), .footer__grid > p:nth-of-type(2) { grid-column: 1 / -1; }
-}
-
-/* ---------- Phone ---------- */
-@media (max-width: 40rem) {
-  .nav { padding-inline: var(--space-sm); }
-  .nav__bar { gap: var(--space-md); padding-left: var(--space-md); min-height: 56px; }
-  .nav nav { display: none; }
-  .nav .btn--small { margin-left: auto; }
-  .wordmark { font-size: var(--text-md); }
-  .hero__panel, .concepts__panel, .pack__main, .pack__price, .about__panel, .request__panel { padding: var(--space-lg); border-radius: var(--radius-card); }
-  .hero__actions .btn { width: 100%; }
-  .chip { font-size: var(--text-xs); }
-  .concept:nth-child(2), .concept:nth-child(3) { grid-column: 1 / -1; }
-  .pack__list, .assure li { font-size: var(--text-md); }
-  .form { padding: var(--space-lg); }
-  .about__lead { font-size: var(--text-lg); }
-}
-
-/* ---------- Motion effects (from the owner's reference video) ---------- */
-/* Sticky nav firms up once the page scrolls */
-.nav__bar { transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
-.nav.is-scrolled .nav__bar { background: var(--glass-solid); box-shadow: var(--glass-shadow-raised); }
-
-/* Glass spotlight that follows the pointer */
-.spot { position: relative; isolation: isolate; overflow: hidden; }
-.spot::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
-  background: radial-gradient(22rem circle at var(--sx, 50%) var(--sy, 50%), var(--spot-light), transparent 65%);
-  opacity: 0; transition: opacity var(--dur-short) var(--ease-out);
-}
-.spot:hover::after { opacity: 1; }
-
-/* Tilting ad cards */
-.tilt { display: block; transition: transform var(--dur-long) var(--ease-out); will-change: transform; }
-.hero__frame[data-tilt] { transition: transform var(--dur-long) var(--ease-out); will-change: transform; }
-
-/* Scroll reveal: hidden only when scripting runs, shown once in view */
-[data-reveal] { transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
-.js [data-reveal]:not(.is-in) { opacity: 0; transform: translateY(28px); }
-.steps__list .step:nth-child(2) { transition-delay: 90ms; }
-.steps__list .step:nth-child(3) { transition-delay: 180ms; }
-.pack__price[data-reveal] { transition-delay: 120ms; }
-
-/* Back to top */
-.to-top {
-  position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: var(--z-sticky-nav);
-  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
-  color: var(--color-ink); background: var(--glass-solid);
-  transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), visibility var(--dur-short);
-}
-.js .to-top:not(.is-shown) { opacity: 0; visibility: hidden; transform: translateY(10px); }
-.to-top:hover { transform: translateY(-2px); }
-.to-top:active { transform: scale(0.95); }
-.to-top:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset: 3px; border-radius: 50%; }
-
-@media (prefers-reduced-motion: reduce) {
-  .js [data-reveal]:not(.is-in) { opacity: 1; transform: none; }
-  [data-reveal], .tilt, .hero__frame[data-tilt], .spot::after, .to-top { transition: none; }
-}
-
-
-.portfolio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px 22px; margin-top:36px }
-.sample { color:inherit; text-decoration:none }
-.sample img { display:block; transition:transform .25s }
-@media (prefers-reduced-motion:no-preference) { .sample:hover img { transform:translateY(-5px) } }
-.sample span,#pair form { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-top:12px }
-.sample small { color:var(--color-accent-text); font-weight:600 }
-.pitch { background:#ff722d; border-radius:16px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:20px; padding:clamp(18px,2vw,36px) }
-.pitch h3 { font:700 clamp(2rem,3vw,3rem)/1 var(--font-display); letter-spacing:-.04em; margin:0 }
-.pitch .btn { padding-inline:16px }
-#pair { margin:auto; border:none; border-radius:20px; background:#fff7ef; color:#20150e; width:min(94vw,120vh,1080px); padding:16px }
-#pair::backdrop { background:#180d07cc }
-#pair form { margin:0 0 14px; position:sticky; top:0; background:inherit }
-#pair h3 { margin:0 }
-#pair button { background:#211610; color:white; border:0; border-radius:30px; padding:12px 20px; cursor:pointer; font:inherit }
-.pair-images,.questions { display:grid; grid-template-columns:1fr 1fr; gap:16px }
-.questions details { border-bottom:1px solid var(--color-rule); padding:18px 0 }
-.questions summary { cursor:pointer; font-weight:600; font-size:1.15rem }
-.questions p { margin-top:10px; color:var(--color-muted) }
-@media(max-width:60rem) { .portfolio { grid-template-columns:repeat(2,minmax(0,1fr)) } .questions { grid-template-columns:1fr } }
-@media(max-width:40rem) { .portfolio,.pair-images { grid-template-columns:1fr } .pitch { padding:26px } }
-</style>
-  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.qfEffectsReady)document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="nav">
-    <div class="nav__bar glass">
-      <a class="wordmark" href="#top" aria-label="QuickFrame Ads, back to the top">
-        <img src="qf-logo-64.png" width="28" height="28" alt="">
-        <span>QuickFrame Ads</span>
-      </a>
-      <nav aria-label="Sections">
-        <ul class="nav__links">
-          <li><a href="#concepts">Concepts</a></li>
-          <li><a href="#price">Price</a></li>
-          <li><a href="#about">About us</a></li>
-        </ul>
-      </nav>
-      <a class="btn btn--small" href="#request" data-magnetic>Free mockup</a>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#top"><img src="qf-logo-64.png" alt="" width="34" height="34">QuickFrame Ads</a>
+  <nav id="menu"><a href="#concepts">Work</a><a href="#motion">Motion</a><a href="#price">Pricing</a><a href="#faq">FAQ</a></nav>
+  <button id="sound" aria-pressed="false" aria-label="Click sounds" title="Toggle click sounds">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg>
+  </button>
+  <a class="btn" href="#request">Free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a>
+  <button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Navigation"><span></span><span></span></button>
+</div></header>
+<main id="main">
+  <section class="wrap cover">
+    <div class="intro">
+      <p class="eyebrow"><i></i> UK product ad studio</p>
+      <h1>One product.<br><em>Two takes.</em></h1>
+      <p class="lead">Send us a product link. We’ll turn your shop photos into two ready-to-post ads, starting with a free mockup.</p>
+      <div class="actions"><a class="btn orange" href="#request">Get my free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a><a class="line" href="#concepts">Explore work <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V21M4 13L12 21L20 13"/></svg></a></div>
     </div>
-  </header>
-
-  <main id="main">
-    <!-- Hero: a bright orange panel with the ad in a glass frame -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container">
-        <div class="hero__panel">
-          <div class="hero__text">
-            <h1 id="hero-title" class="display">Ready-to-post photo ads for UK online shops</h1>
-            <p class="hero__lede">Send one product link and get a free mockup ad for it.</p>
-            <div class="hero__actions">
-              <a class="btn btn--dark" href="#request" data-magnetic>Request a free mockup</a>
-            </div>
-            <p class="hero__note">Free first mockup. Then £75 for two ads if you go ahead.</p>
-          </div>
-          <figure class="hero__figure">
-            <div class="hero__frame glass glass--on-orange" data-tilt="5">
-              <picture>
-                <img class="ad" src="bottle.webp" width="1080" height="1350" fetchpriority="high" alt="Teal bottle above a mountain trail. Take the long way.">
-              </picture>
-            </div>
-            <figcaption>Outdoor concept · Water bottle</figcaption>
-          </figure>
-        </div>
+    <div class="showcase" aria-label="Featured campaigns">
+      <div class="deck">
+        <img id="behind" src="coffee-studio.webp" alt="">
+        <button id="front" aria-label="View both coffee ads"><img src="coffee.webp" alt="Two yellow cups and a croissant smile" fetchpriority="high"></button>
       </div>
-    </section>
-
-    <!-- How it works -->
-    <section class="steps" aria-labelledby="steps-title">
-      <div class="container">
-        <h2 id="steps-title" class="section-title" data-reveal>You see a free mockup before you pay anything</h2>
-        <ol class="steps__list">
-          <li class="step glass spot" data-spotlight data-reveal>
-            <span class="step__num" aria-hidden="true">1</span>
-            <p class="step__title">Send a product link</p>
-            <p class="step__sub">The photos already on your product page are enough.</p>
-          </li>
-          <li class="step glass spot" data-spotlight data-reveal>
-            <span class="step__num" aria-hidden="true">2</span>
-            <p class="step__title">Get one free mockup ad</p>
-            <p class="step__sub">Shared with you only, so you can decide in your own time.</p>
-          </li>
-          <li class="step glass spot" data-spotlight data-reveal>
-            <span class="step__num" aria-hidden="true">3</span>
-            <p class="step__title">Like it? Order two ready-to-post ads for £75</p>
-            <p class="step__sub">Not for you? Nothing to pay, nothing to cancel.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Concept work -->
-    <section class="concepts" id="concepts" aria-labelledby="concepts-title">
-      <div class="container">
-        <div class="concepts__panel glass spot" data-spotlight data-reveal>
-          <div class="concepts__head">
-            <h2 id="concepts-title" class="section-title">One product, two ideas</h2>
-            <p class="concepts__lede">Open a pair to see how the same product can tell two stories. These are AI-generated concepts for fictional products.</p>
-          </div>
-          <div class="portfolio">
-            <a class="sample" href="perfume-studio.webp" data-alt="Light through amber glass. Leave an impression.">
-              <img class="ad" src="perfume.webp" width="1080" height="1350" loading="lazy" alt="An amber bottle against the full moon. Leave an impression.">
-              <span><strong>Perfume</strong><small>View pair ↗</small></span>
-            </a>
-            <a class="sample" href="coffee-studio.webp" data-alt="Espresso pouring into a yellow cup. Start something good.">
-              <img class="ad" src="coffee.webp" width="1080" height="1350" loading="lazy" alt="Two coffees and a croissant arranged as a smile. Start something good.">
-              <span><strong>Coffee</strong><small>View pair ↗</small></span>
-            </a>
-            <a class="sample" href="serum-studio.webp" data-alt="Frosted bottle on green serum. Glow at your own pace.">
-              <img class="ad" src="serum.webp" width="1080" height="1350" loading="lazy" alt="A drop of serum on a cheek. Glow at your own pace.">
-              <span><strong>Skincare</strong><small>View pair ↗</small></span>
-            </a>
-            <a class="sample" href="mouse-studio.webp" data-alt="Mouse casting a cursor shadow. Make your move.">
-              <img class="ad" src="mouse.webp" width="1080" height="1350" loading="lazy" alt="A mouse on a sunlit desk. Make your move.">
-              <span><strong>Wireless mouse</strong><small>View pair ↗</small></span>
-            </a>
-            <a class="sample" href="bottle-studio.webp" data-alt="Teal bottle splashing into water. Take the long way.">
-              <img class="ad" src="bottle.webp" width="1080" height="1350" loading="lazy" alt="Teal bottle above a mountain trail. Take the long way.">
-              <span><strong>Water bottle</strong><small>View pair ↗</small></span>
-            </a>
-            <div class="pitch"><h3>Your product here?</h3><p>Send us a link to your shop and see the first idea for free.</p><a class="btn btn--dark" href="#request">Get a free mockup</a></div>
-          </div>
-          <dialog id="pair" aria-labelledby="pair-title">
-            <form method="dialog"><h3 id="pair-title"></h3><button aria-label="Close comparison">Close ×</button></form>
-            <div class="pair-images"><img class="ad" alt=""><img class="ad" alt=""></div>
-          </dialog>
-        </div>
-      </div>
-    </section>
-
-    <!-- The paid pack -->
-    <section class="pack" id="price" aria-labelledby="pack-title">
-      <div class="container pack__grid">
-        <div class="pack__main glass spot" data-spotlight data-reveal>
-          <h2 id="pack-title" class="section-title">After your free mockup: two ads for one product</h2>
-          <ul class="pack__list">
-            <li>Two static ads for one product</li>
-            <li>Made from your existing product photos</li>
-            <li>One round of edits</li>
-            <li>Sized for the placement you choose</li>
-            <li>Yours to use anywhere once paid</li>
-          </ul>
-        </div>
-        <aside class="pack__price" aria-label="Price" data-reveal>
-          <p class="price"><span class="price__figure">£75</span> <span class="price__unit">for the two ads</span></p>
-          <p class="pack__terms">Paid only if you go ahead after your free mockup.</p>
-          <a class="btn btn--dark" href="#request" data-magnetic>Start with a free mockup</a>
-        </aside>
-      </div>
-    </section>
-
-    <!-- About us -->
-    <section class="container questions" id="faq" aria-labelledby="faq-title">
-      <h2 class="section-title" id="faq-title">Common questions</h2>
-      <div>
-        <details><summary>Do I need a photo shoot?</summary><p>No. Send a link to your product page. We can work from the photos already there.</p></details>
-        <details><summary>What if I don’t like the mockup?</summary><p>You can stop there. The first mockup is free and there’s no obligation to order.</p></details>
-        <details><summary>What does £75 cover?</summary><p>You get two static ads for one product, sized for your chosen placement, plus one round of edits.</p></details>
-        <details><summary>When will my ads be ready?</summary><p>We agree timing by email before we start. If you have a launch date, include it in your request.</p></details>
-      </div>
-    </section>
-
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="about__panel glass spot" data-spotlight data-reveal>
-          <h2 id="about-title" class="section-title">About us</h2>
-          <div class="about__body">
-            <p class="about__lead">QuickFrame Ads is a new UK business making ready-to-post photo ads for small online shops.</p>
-            <p>We’re just starting out, so we’d rather show than tell: send us one product and we’ll make a free test ad. Like it? Then we keep working together.</p>
-            <p class="about__contact">Questions? Email <a href="mailto:quickframe-ads@foundable.app">quickframe-ads@foundable.app</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- The request form -->
-    <section class="request" id="request" aria-labelledby="request-title">
-      <div class="container">
-        <div class="request__panel" data-reveal>
-          <div class="request__intro">
-            <h2 id="request-title" class="section-title">Request your free mockup</h2>
-            <ul class="assure">
-              <li>Free, with no obligation to order</li>
-              <li>Your mockup goes to you and nobody else</li>
-              <li>No photo shoot: product-page photos are enough</li>
-              <li>We agree timing by email before we start</li>
-            </ul>
-          </div>
-
-          <form class="form glass" id="request-form" data-endpoint="https://formsubmit.co/ajax/quickframe-ads@foundable.app" novalidate>
+      <div class="controls"><button class="circle prev" aria-label="Previous product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><span id="count" aria-live="polite">01 / 05 &nbsp; Coffee</span><button class="circle next" aria-label="Next product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
+    </div>
+  </section>
+  <section id="concepts" class="wrap block">
+    <div class="heading"><h2>Selected work<span>.</span></h2><p>Choose a product to compare both ads.<br>All examples are AI-assisted concepts for fictional products.</p></div>
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button aria-pressed="true">All</button><button aria-pressed="false">Food &amp; drink</button><button aria-pressed="false">Beauty</button><button aria-pressed="false">Tech</button><button aria-pressed="false">Outdoors</button>
+    </div>
+    <div class="works">
+      <a class="work" href="coffee-studio.webp" data-category="Food &amp; drink" data-second="Espresso pouring into a yellow cup. Start something good.">
+        <div class="print"><img src="coffee.webp" loading="lazy" alt="Two coffees and a croissant form a smile. Start something good."></div>
+        <div class="caption"><strong>Coffee</strong><small>Food &amp; drink</small></div>
+      </a>
+      <a class="work" href="perfume-studio.webp" data-category="Beauty" data-second="Light through glass. Leave an impression.">
+        <div class="print"><img src="perfume.webp" loading="lazy" alt="Amber perfume framed by the moon. Leave an impression."></div>
+        <div class="caption"><strong>Perfume</strong><small>Beauty</small></div>
+      </a>
+      <a class="work" href="bottle-studio.webp" data-category="Outdoors" data-second="Bottle amid splashing water. Take the long way.">
+        <div class="print"><img src="bottle.webp" loading="lazy" alt="A bottle above a mountain trail. Take the long way."></div>
+        <div class="caption"><strong>Water bottle</strong><small>Outdoors</small></div>
+      </a>
+      <a class="work" href="mouse-studio.webp" data-category="Tech" data-second="A cursor shadow on orange. Make your move.">
+        <div class="print"><img src="mouse.webp" loading="lazy" alt="A mouse on a sunlit desk. Make your move."></div>
+        <div class="caption"><strong>Wireless mouse</strong><small>Tech</small></div>
+      </a>
+      <a class="work" href="serum-studio.webp" data-category="Beauty" data-second="Green serum on glass. Glow at your own pace.">
+        <div class="print"><img src="serum.webp" loading="lazy" alt="A drop of serum on a cheek. Glow at your own pace."></div>
+        <div class="caption"><strong>Face serum</strong><small>Beauty</small></div>
+      </a>
+      <a class="pitch" href="#request"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></span><h3>What would<br>yours <em>look like?</em></h3><u>Request a free mockup</u></a>
+    </div>
+    <dialog id="pair" aria-labelledby="pair-title">
+      <div class="caption"><h3 id="pair-title">Ad pair</h3><button class="circle close" aria-label="Close">×</button></div>
+      <div class="pair"><img alt=""><img alt=""></div>
+      <div class="controls"><button class="circle prev" aria-label="Previous pair"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><span aria-live="polite" id="pair-count"></span><button class="circle next" aria-label="Next pair"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
+    </dialog>
+  </section>
+  <section id="motion"><div class="wrap films block">
+    <div><p class="eyebrow"><i></i> Short films</p><h2>In <em>motion.</em></h2>
+      <p>Eight seconds, two very different moods. Play a film to see how a still campaign moves.</p>
+      <a class="line" href="mailto:quickframe-ads@foundable.app?subject=Motion%20ad%20enquiry">Ask about video pricing <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a>
+    </div>
+    <figure><div class="player">
+      <video controls playsinline preload="none" poster="coffee-studio.webp" aria-label="Coffee for two, silent product ad" src="coffee.mp4"></video>
+      <button class="play" aria-label="Play Coffee for two"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z"/></svg></button>
+    </div><figcaption>Coffee for two<small>00:08</small></figcaption></figure>
+    <figure><div class="player">
+      <video controls playsinline preload="none" poster="perfume-studio.webp" aria-label="After dusk, silent product ad" src="perfume.mp4"></video>
+      <button class="play" aria-label="Play After dusk"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z"/></svg></button>
+    </div><figcaption>After dusk<small>00:08</small></figcaption></figure>
+  </div></section>
+  <section class="wrap block split" id="price">
+    <div><p class="eyebrow"><i></i> Photo ad package</p><h2>Two ads for <em>£75.</em></h2><a class="btn" href="#request">Start with a free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a></div>
+    <ol>
+      <li><h3>Send a product link</h3><p>We’ll use the photos from your shop. Tell us where the ad will run and when you need it.</p></li>
+      <li><h3>See your free mockup</h3><p>We’ll email it to you privately. If you decide to stop there, you owe nothing.</p></li>
+      <li><h3>Choose the £75 package</h3><p>Get two static ads for one product, sized for your placement. One round of edits is included.</p></li>
+    </ol>
+  </section>
+  <section class="wrap block split" id="faq">
+    <h2>Questions<span>?</span></h2>
+    <div>
+      <details><summary>Do I need a photo shoot?</summary><p>No. Start with a link to your product page. If we need another angle, we’ll ask.</p></details>
+      <details><summary>How long does it take?</summary><p>We agree timing by email before starting. Include any launch date in your request.</p></details>
+      <details><summary>Where can I use the ads?</summary><p>Once paid for, the finished ads are yours to use anywhere. Let us know your preferred size before we start.</p></details>
+      <details><summary>Can I order a video?</summary><p>Yes. Email us with your product, preferred length and platform for a separate quote.</p></details>
+    </div>
+  </section>
+  <section id="request"><div class="wrap block split">
+    <div><h2>Show us your <em>product.</em></h2><p>Get a free mockup by email. No card or commitment required.</p></div>
+    <form class="form glass" id="request-form" data-endpoint="https://formsubmit.co/ajax/quickframe-ads@foundable.app" novalidate>
             <input type="hidden" name="_subject" value="New free mockup request (QuickFrame Ads)">
             <input type="hidden" name="_template" value="table">
             <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -610,220 +136,8 @@ a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset
             <p class="form__privacy">We only use your details to send your mockup. No mailing list. Ask and we’ll delete them. Requests reach us by email through FormSubmit.</p>
             <div class="form__status" role="status" aria-live="polite" tabindex="-1"></div>
           </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__grid">
-      <a class="wordmark" href="#top">
-        <img src="qf-logo-64.png" width="28" height="28" alt="">
-        <span>QuickFrame Ads</span>
-      </a>
-      <p>Based in the UK<br><a href="mailto:quickframe-ads@foundable.app">quickframe-ads@foundable.app</a></p>
-      <p><strong>Privacy.</strong> Details are used only to reply about your mockup, and deleted on request.</p>
-      <p class="footer__legal">© 2026 QuickFrame Ads</p>
-    </div>
-  </footer>
-
-  <a class="to-top glass" href="#top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 15V5M5 9.5 10 4.5l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-
-  <script>
-// Request form: inline errors linked with aria-describedby, focus on the first invalid
-// field, errors cleared as the visitor types. This local copy has no endpoint, so it
-// never claims to have sent anything; Foundable's own form handles saving on the live site.
-(function () {
-  const form = document.getElementById('request-form');
-  if (!form) return;
-  const status = form.querySelector('.form__status');
-
-  const messages = {
-    name: 'Enter your name.',
-    email: 'Enter your email address, like name@yourshop.co.uk.',
-    link: 'Enter the product page address, like yourshop.co.uk/products/…',
-  };
-
-  // People type shop addresses without https://. Add it so type="url" accepts them.
-  const link = form.elements.link;
-  function normaliseLink() {
-    const v = link.value.trim();
-    if (v && !/^[a-z][a-z0-9+.-]*:\/\//i.test(v)) link.value = 'https://' + v;
-  }
-  link.addEventListener('blur', normaliseLink);
-
-  function isValid(input) {
-    const v = input.value.trim();
-    if (input.required && !v) return false;
-    if (input.name === 'link' && v) {
-      try {
-        const u = new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(v) ? v : 'https://' + v);
-        return /^https?:$/.test(u.protocol) && u.hostname.includes('.');
-      } catch (e) { return false; }
-    }
-    return input.checkValidity();
-  }
-
-  function showError(input, show) {
-    const err = document.getElementById(input.id + '-error');
-    if (!err) return;
-    input.setAttribute('aria-invalid', show ? 'true' : 'false');
-    err.textContent = show ? messages[input.name] : '';
-    err.hidden = !show;
-  }
-
-  const required = Array.from(form.querySelectorAll('[required]'));
-  required.forEach((input) => {
-    input.addEventListener('input', () => {
-      if (input.getAttribute('aria-invalid') === 'true' && isValid(input)) showError(input, false);
-    });
-  });
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    status.textContent = '';
-    let first = null;
-    required.forEach((input) => {
-      const ok = isValid(input);
-      showError(input, !ok);
-      if (!ok && !first) first = input;
-    });
-    if (first) { first.focus(); return; }
-    normaliseLink();
-
-    const name = form.elements.name.value.trim().split(/\s+/)[0];
-    const email = form.elements.email.value.trim();
-    const endpoint = form.dataset.endpoint;
-
-    if (!endpoint) {
-      status.innerHTML = '';
-      const a = document.createElement('p');
-      a.textContent = 'Local preview: nothing was sent from this copy of the page.';
-      const b = document.createElement('p');
-      b.className = 'muted';
-      b.textContent = 'On the live site the message will read: “Thanks, ' + name + '. Your request is in. We’ll reply to ' + email + ' to agree when your mockup will be ready.”';
-      status.append(a, b);
-      status.focus();
-      return;
-    }
-
-    const button = form.querySelector('button[type="submit"]');
-    button.disabled = true;
-    fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-      .then((r) => r.json().then((j) => ({ ok: r.ok && String(j.success) === 'true' })))
-      .then((r) => {
-        if (r.ok) {
-          status.textContent = 'Thanks, ' + name + '. Your request is in. We’ll reply to ' + email + ' to agree when your mockup will be ready.';
-          form.reset();
-        } else {
-          status.textContent = 'That didn’t go through. Please try again, or email quickframe-ads@foundable.app.';
-        }
-      })
-      .catch(() => { status.textContent = 'That didn’t go through. Please try again, or email quickframe-ads@foundable.app.'; })
-      .finally(() => { button.disabled = false; status.focus(); });
-  });
-})();
-
-</script>
-  <script>
-// Motion effects, picked from the owner's reference video (11 Dec 2026):
-// magnetic buttons, a glass spotlight that follows the pointer, tilting ad cards,
-// scroll reveal, a sticky nav that firms up on scroll, and a back-to-top button.
-// Pointer effects run only with a fine pointer; everything is skipped for reduced motion.
-(function () {
-  window.qfEffectsReady = true;
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-  /* Sticky nav: firmer glass once the page scrolls */
-  const nav = document.querySelector('.nav');
-  const toTop = document.querySelector('.to-top');
-  let ticking = false;
-  function onScroll() {
-    const y = window.scrollY;
-    if (nav) nav.classList.toggle('is-scrolled', y > 12);
-    if (toTop) toTop.classList.toggle('is-shown', y > 900);
-    ticking = false;
-  }
-  window.addEventListener('scroll', () => {
-    if (!ticking) { window.requestAnimationFrame(onScroll); ticking = true; }
-  }, { passive: true });
-  onScroll();
-
-  /* Scroll reveal: each marked block rises in once */
-  const revealEls = document.querySelectorAll('[data-reveal]');
-  if (reduce || !('IntersectionObserver' in window)) {
-    revealEls.forEach((el) => el.classList.add('is-in'));
-  } else {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
-      });
-    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
-    revealEls.forEach((el) => io.observe(el));
-  }
-
-  if (reduce || !finePointer) return;
-
-  /* Magnetic buttons: drift gently toward the pointer, snap back on leave */
-  document.querySelectorAll('[data-magnetic]').forEach((el) => {
-    const pull = 0.28, max = 10;
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      const dx = (e.clientX - (r.left + r.width / 2)) * pull;
-      const dy = (e.clientY - (r.top + r.height / 2)) * pull;
-      el.style.translate = Math.max(-max, Math.min(max, dx)).toFixed(1) + 'px ' + Math.max(-max, Math.min(max, dy)).toFixed(1) + 'px';
-    });
-    el.addEventListener('pointerleave', () => { el.style.translate = '0px 0px'; });
-  });
-
-  /* Glass spotlight: a soft light follows the pointer across glass panels */
-  document.querySelectorAll('[data-spotlight]').forEach((el) => {
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      el.style.setProperty('--sx', (e.clientX - r.left) + 'px');
-      el.style.setProperty('--sy', (e.clientY - r.top) + 'px');
-    });
-  });
-
-  /* Tilt: ad cards lean gently with the pointer */
-  document.querySelectorAll('[data-tilt]').forEach((el) => {
-    const maxDeg = parseFloat(el.dataset.tilt) || 6;
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width - 0.5;
-      const py = (e.clientY - r.top) / r.height - 0.5;
-      el.style.transform = 'perspective(900px) rotateX(' + (-py * maxDeg).toFixed(2) + 'deg) rotateY(' + (px * maxDeg).toFixed(2) + 'deg)';
-    });
-    el.addEventListener('pointerleave', () => { el.style.transform = ''; });
-  });
-})();
-
-</script>
-<script>
-(() => {
-  const pair = document.getElementById('pair');
-  if (!pair.showModal) return;
-  const [first, second] = pair.querySelectorAll('img');
-  document.querySelectorAll('.sample').forEach(link => {
-    link.setAttribute('aria-haspopup', 'dialog');
-    link.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
-      event.preventDefault();
-      const preview = link.querySelector('img');
-      first.src = preview.src;
-      first.alt = preview.alt;
-      second.src = link.href;
-      second.alt = link.dataset.alt;
-      pair.querySelector('h3').textContent = link.querySelector('strong').textContent;
-      pair.showModal();
-      pair.scrollTop = 0;
-    });
-  });
-  pair.addEventListener('click', event => {
-    if (event.target === pair) pair.close();
-  });
-})();
-</script>
-</body>
-</html>
+  </div></section>
+</main>
+<footer class="wrap" id="about"><div><a class="brand" href="#top"><img width="30" height="30" src="qf-logo-64.png" alt="">QuickFrame Ads</a><p>UK studio making product ads for small online shops.</p></div>
+<a href="mailto:quickframe-ads@foundable.app">quickframe-ads@foundable.app</a><a href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11L12 3L20 11"/></svg></a></footer>
+</body></html>
