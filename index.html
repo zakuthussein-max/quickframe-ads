@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>QuickFrame Ads — Product photography concepts &amp; motion ads</title>
+  <title>QuickFrame Ads | Product ads and short films</title>
   <meta name="description" content="QuickFrame Ads is a UK studio making ready-to-post photo ads for small online shops. Get a free test ad for one product, then two finished ads for £75 if you like it.">
   <meta name="theme-color" content="#FC4F00">
   <link rel="icon" href="qf-logo-64.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Rethink+Sans:wght@700&display=swap">
-  <link rel="stylesheet" href="studio.css">
-  <script src="studio.js" defer></script>
+  <link rel="stylesheet" href="studio.css?v=3">
+  <script src="studio.js?v=3" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
-  <a class="brand" href="#top"><img src="qf-logo-64.png" alt="" width="34" height="34">QuickFrame Ads</a>
-  <nav id="menu"><a href="#concepts">Work</a><a href="#motion">Motion</a><a href="#price">Pricing</a><a href="#faq">FAQ</a></nav>
+  <a class="brand" href="#top"><img src="qf-logo-64.png" alt="" width="34" height="34"><span>QuickFrame<span class="suffix"> Ads</span></span></a>
+  <nav id="menu" aria-label="Main"><a href="#concepts">Work</a><a href="#motion">Motion</a><a href="#price">Pricing</a><a href="#faq">FAQ</a></nav>
   <button id="sound" aria-pressed="false" aria-label="Click sounds" title="Toggle click sounds">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg>
   </button>
@@ -27,23 +27,28 @@
 <main id="main">
   <section class="wrap cover">
     <div class="intro">
-      <p class="eyebrow"><i></i> UK product ad studio</p>
-      <h1>One product.<br><em>Two takes.</em></h1>
-      <p class="lead">Send us a product link. We’ll turn your shop photos into two ready-to-post ads, starting with a free mockup.</p>
-      <div class="actions"><a class="btn orange" href="#request">Get my free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a><a class="line" href="#concepts">Explore work <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V21M4 13L12 21L20 13"/></svg></a></div>
+      <h1>One product.<br><span>Two takes.</span></h1>
+      <p class="lead">Send us a product link. We’ll turn your shop photos into two different ads. Your first mockup is free.</p>
+      <div class="actions"><a class="btn orange" data-magnetic href="#request">Get a free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a><a class="line" href="#concepts">Explore work <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V21M4 13L12 21L20 13"/></svg></a></div>
     </div>
-    <div class="showcase" aria-label="Featured campaigns">
+    <div class="showcase" role="region" aria-label="Featured products" aria-roledescription="carousel">
       <div class="deck">
         <img id="behind" src="coffee-studio.webp" alt="">
         <button id="front" aria-label="View both coffee ads"><img src="coffee.webp" alt="Two yellow cups and a croissant smile" fetchpriority="high"></button>
       </div>
-      <div class="controls"><button class="circle prev" aria-label="Previous product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><span id="count" aria-live="polite">01 / 05 &nbsp; Coffee</span><button class="circle next" aria-label="Next product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
+      <div class="controls"><button class="circle prev" aria-label="Previous product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><div class="roll" role="group" aria-label="Choose a product"></div><span class="visually-hidden" id="count" aria-live="polite">Coffee, 1 of 5</span><button class="circle next" aria-label="Next product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
     </div>
   </section>
   <section id="concepts" class="wrap block">
-    <div class="heading"><h2>Selected work<span>.</span></h2><p>Choose a product to compare both ads.<br>All examples are AI-assisted concepts for fictional products.</p></div>
+    <div class="heading"><h2>Selected work</h2><p>Open any product to compare both takes.<br>AI-assisted concepts for fictional products.</p></div>
+    <div class="toolbar">
+    <select id="category" aria-label="Filter by category" hidden></select>
     <div class="filters" role="group" aria-label="Filter by category">
       <button aria-pressed="true">All</button><button aria-pressed="false">Food &amp; drink</button><button aria-pressed="false">Beauty</button><button aria-pressed="false">Tech</button><button aria-pressed="false">Outdoors</button>
+    </div>
+    <div class="takes" role="group" aria-label="Choose the gallery view" hidden>
+      <button aria-pressed="true">Take 1</button><button aria-pressed="false">Take 2</button>
+    </div>
     </div>
     <div class="works">
       <a class="work" href="coffee-studio.webp" data-category="Food &amp; drink" data-second="Espresso pouring into a yellow cup. Start something good.">
@@ -66,17 +71,20 @@
         <div class="print"><img src="serum.webp" loading="lazy" alt="A drop of serum on a cheek. Glow at your own pace."></div>
         <div class="caption"><strong>Face serum</strong><small>Beauty</small></div>
       </a>
-      <a class="pitch" href="#request"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></span><h3>What would<br>yours <em>look like?</em></h3><u>Request a free mockup</u></a>
+      <a class="pitch" href="#request"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></span><h3>What would<br>yours look like?</h3><u>Request a free mockup</u></a>
     </div>
     <dialog id="pair" aria-labelledby="pair-title">
       <div class="caption"><h3 id="pair-title">Ad pair</h3><button class="circle close" aria-label="Close">×</button></div>
       <div class="pair"><img alt=""><img alt=""></div>
+      <div class="takes" role="group" aria-label="Choose a take">
+        <button aria-pressed="true">Take 1</button><button aria-pressed="false">Take 2</button>
+      </div>
       <div class="controls"><button class="circle prev" aria-label="Previous pair"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><span aria-live="polite" id="pair-count"></span><button class="circle next" aria-label="Next pair"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
     </dialog>
   </section>
   <section id="motion"><div class="wrap films block">
-    <div><p class="eyebrow"><i></i> Short films</p><h2>In <em>motion.</em></h2>
-      <p>Eight seconds, two very different moods. Play a film to see how a still campaign moves.</p>
+    <div><h2>Short films</h2>
+      <p>A morning coffee and a perfume after dark. See how each ad plays out in eight seconds.</p>
       <a class="line" href="mailto:quickframe-ads@foundable.app?subject=Motion%20ad%20enquiry">Ask about video pricing <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a>
     </div>
     <figure><div class="player">
@@ -89,7 +97,7 @@
     </div><figcaption>After dusk<small>00:08</small></figcaption></figure>
   </div></section>
   <section class="wrap block split" id="price">
-    <div><p class="eyebrow"><i></i> Photo ad package</p><h2>Two ads for <em>£75.</em></h2><a class="btn" href="#request">Start with a free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a></div>
+    <div><h2>Two photo ads<br>for <span>£75</span></h2><a class="btn" href="#request">Start with a free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a></div>
     <ol>
       <li><h3>Send a product link</h3><p>We’ll use the photos from your shop. Tell us where the ad will run and when you need it.</p></li>
       <li><h3>See your free mockup</h3><p>We’ll email it to you privately. If you decide to stop there, you owe nothing.</p></li>
@@ -97,7 +105,7 @@
     </ol>
   </section>
   <section class="wrap block split" id="faq">
-    <h2>Questions<span>?</span></h2>
+    <h2>Questions?</h2>
     <div>
       <details><summary>Do I need a photo shoot?</summary><p>No. Start with a link to your product page. If we need another angle, we’ll ask.</p></details>
       <details><summary>How long does it take?</summary><p>We agree timing by email before starting. Include any launch date in your request.</p></details>
@@ -106,8 +114,8 @@
     </div>
   </section>
   <section id="request"><div class="wrap block split">
-    <div><h2>Show us your <em>product.</em></h2><p>Get a free mockup by email. No card or commitment required.</p></div>
-    <form class="form glass" id="request-form" data-endpoint="https://formsubmit.co/ajax/quickframe-ads@foundable.app" novalidate>
+    <div><h2>Show us your<br>product.</h2><p>Get a free mockup by email. No card or commitment required.</p></div>
+    <form class="form" id="request-form" data-endpoint="https://formsubmit.co/ajax/quickframe-ads@foundable.app" novalidate>
             <input type="hidden" name="_subject" value="New free mockup request (QuickFrame Ads)">
             <input type="hidden" name="_template" value="table">
             <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -132,12 +140,13 @@
               <textarea id="details" name="details" maxlength="2000" rows="3" aria-describedby="details-hint"></textarea>
               <p class="field__hint" id="details-hint">A sale, a launch, or where the ad will run</p>
             </div>
-            <button class="btn btn--dark btn--block" type="submit" data-magnetic>Send my request</button>
+            <button class="btn" type="submit">Send my request</button>
             <p class="form__privacy">We only use your details to send your mockup. No mailing list. Ask and we’ll delete them. Requests reach us by email through FormSubmit.</p>
             <div class="form__status" role="status" aria-live="polite" tabindex="-1"></div>
           </form>
   </div></section>
 </main>
 <footer class="wrap" id="about"><div><a class="brand" href="#top"><img width="30" height="30" src="qf-logo-64.png" alt="">QuickFrame Ads</a><p>UK studio making product ads for small online shops.</p></div>
-<a href="mailto:quickframe-ads@foundable.app">quickframe-ads@foundable.app</a><a href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11L12 3L20 11"/></svg></a></footer>
+<a href="mailto:quickframe-ads@foundable.app">quickframe-ads@foundable.app</a><a class="to-top" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11L12 3L20 11"/></svg></a></footer>
+<a href="#top" class="up circle" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11L12 3L20 11"/></svg></a>
 </body></html>
