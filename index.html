@@ -390,6 +390,27 @@ a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset
   [data-reveal], .tilt, .hero__frame[data-tilt], .spot::after, .to-top { transition: none; }
 }
 
+
+.portfolio { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px 22px; margin-top:36px }
+.sample { color:inherit; text-decoration:none }
+.sample img { display:block; transition:transform .25s }
+@media (prefers-reduced-motion:no-preference) { .sample:hover img { transform:translateY(-5px) } }
+.sample span,#pair form { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-top:12px }
+.sample small { color:var(--color-accent-text); font-weight:600 }
+.pitch { background:#ff722d; border-radius:16px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:20px; padding:clamp(18px,2vw,36px) }
+.pitch h3 { font:700 clamp(2rem,3vw,3rem)/1 var(--font-display); letter-spacing:-.04em; margin:0 }
+.pitch .btn { padding-inline:16px }
+#pair { margin:auto; border:none; border-radius:20px; background:#fff7ef; color:#20150e; width:min(94vw,120vh,1080px); padding:16px }
+#pair::backdrop { background:#180d07cc }
+#pair form { margin:0 0 14px; position:sticky; top:0; background:inherit }
+#pair h3 { margin:0 }
+#pair button { background:#211610; color:white; border:0; border-radius:30px; padding:12px 20px; cursor:pointer; font:inherit }
+.pair-images,.questions { display:grid; grid-template-columns:1fr 1fr; gap:16px }
+.questions details { border-bottom:1px solid var(--color-rule); padding:18px 0 }
+.questions summary { cursor:pointer; font-weight:600; font-size:1.15rem }
+.questions p { margin-top:10px; color:var(--color-muted) }
+@media(max-width:60rem) { .portfolio { grid-template-columns:repeat(2,minmax(0,1fr)) } .questions { grid-template-columns:1fr } }
+@media(max-width:40rem) { .portfolio,.pair-images { grid-template-columns:1fr } .pitch { padding:26px } }
 </style>
   <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.qfEffectsReady)document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
 </head>
@@ -424,17 +445,15 @@ a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset
             <div class="hero__actions">
               <a class="btn btn--dark" href="#request" data-magnetic>Request a free mockup</a>
             </div>
-            <p class="hero__note">No card, no obligation.</p>
+            <p class="hero__note">Free first mockup. Then £75 for two ads if you go ahead.</p>
           </div>
           <figure class="hero__figure">
             <div class="hero__frame glass glass--on-orange" data-tilt="5">
               <picture>
-                <img class="ad" src="keyboard-desk-halves-640.jpg" srcset="keyboard-desk-halves-640.jpg 640w, keyboard-desk-halves-1200.jpg 1200w" sizes="(min-width: 60rem) 440px, 90vw" width="640" height="800" fetchpriority="high" alt="Ad mockup: a black split keyboard on a sunlit wood desk, its two halves either side of the words Make room for your setup.">
+                <img class="ad" src="bottle.webp" width="1080" height="1350" fetchpriority="high" alt="Teal bottle above a mountain trail. Take the long way.">
               </picture>
-              <p class="chip chip--top glass">Free mockup first</p>
-              <p class="chip chip--bottom glass">Then £75 for two ads</p>
             </div>
-            <figcaption>Concept mockup with a stand-in product photo.</figcaption>
+            <figcaption>Outdoor concept · Water bottle</figcaption>
           </figure>
         </div>
       </div>
@@ -469,29 +488,36 @@ a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset
       <div class="container">
         <div class="concepts__panel glass spot" data-spotlight data-reveal>
           <div class="concepts__head">
-            <h2 id="concepts-title" class="section-title">Concept mockups, not client work</h2>
-            <p class="concepts__lede">We’re new, so these are samples made to show the style. The products in them are stand-ins, and no brand commissioned them.</p>
+            <h2 id="concepts-title" class="section-title">One product, two ideas</h2>
+            <p class="concepts__lede">Open a pair to see how the same product can tell two stories. These are AI-generated concepts for fictional products.</p>
           </div>
-          <div class="concepts__grid">
-            <figure class="concept concept--lead">
-              <picture class="tilt" data-tilt="6">
-                <img class="ad" src="keyboard-desk-full-640.jpg" srcset="keyboard-desk-full-640.jpg 640w, keyboard-desk-full-1200.jpg 1200w" sizes="(min-width: 60rem) 560px, 90vw" width="640" height="800" loading="lazy" alt="Ad mockup: a full black split keyboard on a wood desk under the headline Make room for your setup.">
-              </picture>
-              <figcaption><strong>Split keyboard, desk scene.</strong> Stand-in keyboard.</figcaption>
-            </figure>
-            <figure class="concept">
-              <picture class="tilt" data-tilt="6">
-                <img class="ad" src="headphones-train-table-640.jpg" srcset="headphones-train-table-640.jpg 640w, headphones-train-table-1200.jpg 1200w" sizes="(min-width: 60rem) 300px, 90vw" width="640" height="800" loading="lazy" alt="Ad mockup: sand-coloured headphones on a train table by a window, under the words A moment of quiet.">
-              </picture>
-              <figcaption><strong>Headphones, train table.</strong> Stand-in headphones.</figcaption>
-            </figure>
-            <figure class="concept">
-              <picture class="tilt" data-tilt="6">
-                <img class="ad" src="headset-sound-keeps-up-640.jpg" srcset="headset-sound-keeps-up-640.jpg 640w, headset-sound-keeps-up-1200.jpg 1200w" sizes="(min-width: 60rem) 300px, 90vw" width="640" height="800" loading="lazy" alt="Ad mockup: a dark grey headset on an orange background under the headline Sound that keeps up, with a Shop now button.">
-              </picture>
-              <figcaption><strong>Headset, studio colour.</strong> Fictional product.</figcaption>
-            </figure>
+          <div class="portfolio">
+            <a class="sample" href="perfume-studio.webp" data-alt="Light through amber glass. Leave an impression.">
+              <img class="ad" src="perfume.webp" width="1080" height="1350" loading="lazy" alt="An amber bottle against the full moon. Leave an impression.">
+              <span><strong>Perfume</strong><small>View pair ↗</small></span>
+            </a>
+            <a class="sample" href="coffee-studio.webp" data-alt="Espresso pouring into a yellow cup. Start something good.">
+              <img class="ad" src="coffee.webp" width="1080" height="1350" loading="lazy" alt="Two coffees and a croissant arranged as a smile. Start something good.">
+              <span><strong>Coffee</strong><small>View pair ↗</small></span>
+            </a>
+            <a class="sample" href="serum-studio.webp" data-alt="Frosted bottle on green serum. Glow at your own pace.">
+              <img class="ad" src="serum.webp" width="1080" height="1350" loading="lazy" alt="A drop of serum on a cheek. Glow at your own pace.">
+              <span><strong>Skincare</strong><small>View pair ↗</small></span>
+            </a>
+            <a class="sample" href="mouse-studio.webp" data-alt="Mouse casting a cursor shadow. Make your move.">
+              <img class="ad" src="mouse.webp" width="1080" height="1350" loading="lazy" alt="A mouse on a sunlit desk. Make your move.">
+              <span><strong>Wireless mouse</strong><small>View pair ↗</small></span>
+            </a>
+            <a class="sample" href="bottle-studio.webp" data-alt="Teal bottle splashing into water. Take the long way.">
+              <img class="ad" src="bottle.webp" width="1080" height="1350" loading="lazy" alt="Teal bottle above a mountain trail. Take the long way.">
+              <span><strong>Water bottle</strong><small>View pair ↗</small></span>
+            </a>
+            <div class="pitch"><h3>Your product here?</h3><p>Send us a link to your shop and see the first idea for free.</p><a class="btn btn--dark" href="#request">Get a free mockup</a></div>
           </div>
+          <dialog id="pair" aria-labelledby="pair-title">
+            <form method="dialog"><h3 id="pair-title"></h3><button aria-label="Close comparison">Close ×</button></form>
+            <div class="pair-images"><img class="ad" alt=""><img class="ad" alt=""></div>
+          </dialog>
         </div>
       </div>
     </section>
@@ -518,6 +544,16 @@ a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset
     </section>
 
     <!-- About us -->
+    <section class="container questions" id="faq" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">Common questions</h2>
+      <div>
+        <details><summary>Do I need a photo shoot?</summary><p>No. Send a link to your product page. We can work from the photos already there.</p></details>
+        <details><summary>What if I don’t like the mockup?</summary><p>You can stop there. The first mockup is free and there’s no obligation to order.</p></details>
+        <details><summary>What does £75 cover?</summary><p>You get two static ads for one product, sized for your chosen placement, plus one round of edits.</p></details>
+        <details><summary>When will my ads be ready?</summary><p>We agree timing by email before we start. If you have a launch date, include it in your request.</p></details>
+      </div>
+    </section>
+
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="container">
         <div class="about__panel glass spot" data-spotlight data-reveal>
@@ -763,6 +799,31 @@ a:focus-visible { outline: 3px solid var(--color-focus-on-light); outline-offset
   });
 })();
 
+</script>
+<script>
+(() => {
+  const pair = document.getElementById('pair');
+  if (!pair.showModal) return;
+  const [first, second] = pair.querySelectorAll('img');
+  document.querySelectorAll('.sample').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      const preview = link.querySelector('img');
+      first.src = preview.src;
+      first.alt = preview.alt;
+      second.src = link.href;
+      second.alt = link.dataset.alt;
+      pair.querySelector('h3').textContent = link.querySelector('strong').textContent;
+      pair.showModal();
+      pair.scrollTop = 0;
+    });
+  });
+  pair.addEventListener('click', event => {
+    if (event.target === pair) pair.close();
+  });
+})();
 </script>
 </body>
 </html>
