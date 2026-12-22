@@ -6,6 +6,8 @@ body{padding-top:var(--bar);background:var(--paper);color:var(--ink);font:17px/1
 a,button,summary{color:inherit;cursor:pointer;text-decoration:none;transition:background .25s,color .25s,transform .25s var(--ease)}
 button{padding:0;border:0;background:none;font:inherit}
 button:active,.btn:active,.work:active{transform:scale(.96)}
+::selection{background:#ffb48f;color:#190e07}
+input,textarea{caret-color:#cf4000}
 :focus-visible{outline:3px solid #1376de;outline-offset:4px}
 img,video{display:block;width:100%}
 [hidden]{display:none!important}
@@ -46,6 +48,7 @@ h1 span,h2 span{color:#cf4000}
 .actions{gap:28px;margin-top:36px;flex-wrap:wrap}
 .line{font-weight:600;border-bottom:1px solid;padding:3px 0;display:inline-block}
 .deck{touch-action:pan-y pinch-zoom;width:100%;aspect-ratio:1.14;position:relative}
+.deck img,.roll img{height:auto}
 .deck>*{position:absolute;width:63%;border-radius:5px;overflow:hidden;box-shadow:0 14px 28px #34190024}
 #behind{right:5%;top:3%;transform:rotate(10deg);transition:transform .6s var(--ease)}
 #front{left:8%;top:6%;transform:rotate(-8deg);transition:transform .45s var(--ease)}
@@ -60,7 +63,16 @@ h1 span,h2 span{color:#cf4000}
 .roll button[aria-pressed=true]{border-color:var(--ink)}
 .roll img{aspect-ratio:4/5;object-fit:cover;border-radius:2px}
 .roll button:hover{transform:translateY(-4px)}
+.showcase{container-type:inline-size}
 .showcase .controls{margin-top:30px}
+#count{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+/* Eight thumbnails need their own row on narrow screens; the name then sits between the arrows. */
+@container (max-width:520px){
+ .showcase .controls{display:grid;grid-template-columns:44px 1fr 44px;gap:16px 10px}
+ .roll{grid-column:1/-1;grid-row:1;justify-content:space-between;gap:3px}
+ .roll button{flex:0 1 44px;width:auto}
+ #count{position:static;clip-path:none;width:auto;height:auto;text-align:center}
+}
 .controls{justify-content:center;gap:18px;margin-top:24px}
 .circle{font:22px Arial;border:1px solid #bfb9af}
 .circle:disabled{opacity:.4;cursor:default}
@@ -94,6 +106,7 @@ strong,h3{font-size:clamp(21px,1.75vw,28px);letter-spacing:-.04em}
 .pitch span{align-self:flex-end;font:64px/1 Arial;transition:transform .35s}
 .pitch:hover span{transform:rotate(45deg)}
 .pitch h3{font-size:clamp(30px,3.4vw,52px)}
+.btn:disabled{opacity:.65;cursor:progress}
 dialog{background:var(--paper);color:var(--ink);border:0;border-radius:16px;width:min(96vw,calc(150dvh - 208px),1150px);padding:16px;max-height:94dvh}
 dialog::backdrop{background:#16120edb}
 body:has(dialog[open]){overflow:hidden}
@@ -104,10 +117,10 @@ dialog .controls{margin-top:12px}
 dialog .takes{display:none}
 dialog .controls:has(:disabled){display:none}
 #motion{background:#221f1c;color:var(--paper)}
-.films{grid-template-columns:1.2fr 1fr 1fr;gap:26px}
-.films h2{margin:0 0 22px}
-.films p{color:#dbd5cc;max-width:29ch}
-.films a{margin-top:24px}
+.films{grid-template-columns:repeat(3,1fr);gap:26px 22px}
+.films>div{grid-column:1/-1;display:flex;justify-content:space-between;align-items:end;gap:24px 40px;flex-wrap:wrap;margin-bottom:14px}
+.films p{color:#dbd5cc;max-width:44ch}
+.films a{margin-top:18px}
 .films a:hover{color:#ff9166}
 .player video{height:100%;object-fit:cover}
 .play{position:absolute;inset:0;margin:auto;width:68px;height:68px;background:var(--paper);color:var(--ink);font-size:24px;padding-left:4px}
@@ -139,7 +152,7 @@ footer{padding:46px 0;flex-wrap:wrap}
 footer p{margin-top:10px}
 @media(max-width:1000px){
  .wrap{width:91%}.bar{gap:10px}nav{gap:18px}.works{grid-template-columns:repeat(2,1fr)}
- .films{grid-template-columns:1fr 1fr}.films>div{grid-column:1/-1}.films p{max-width:50ch}
+ .pitch{grid-column:1/-1;aspect-ratio:auto;gap:40px;padding:6%}.films{gap:26px 16px}figcaption{flex-wrap:wrap;gap:2px 12px}
  .actions{gap:16px}.orange{padding:14px 18px}.intro{padding-right:10px}
 }
 @media(max-width:800px){
@@ -161,7 +174,7 @@ footer p{margin-top:10px}
 }
 @media(max-width:620px){
  .works,.pair,.films{grid-template-columns:1fr}.works{gap:28px}.pitch{aspect-ratio:auto;gap:18px}.pitch h3{font-size:40px}
- .films{gap:38px}.bar .btn{padding:9px 11px}
+ .films{gap:38px}.films>div{margin-bottom:0}.bar .btn{padding:9px 11px}
  .controls{gap:12px}
 }
 @media(max-width:720px){
@@ -177,8 +190,7 @@ footer p{margin-top:10px}
  dialog .controls{margin-top:6px}
 }
 @media(max-width:420px){
- .roll{gap:3px}.roll button{width:clamp(29px,10vw,38px)}
- .showcase .controls{gap:6px}
+ .bar{gap:4px}
 }
 @media(max-width:390px){.brand{font-size:16px}.bar .btn{font-size:12px;padding:9px}#sound,#toggle{width:32px}.bar{gap:2px}.intro{padding:0}.actions{gap:12px}.actions .btn{padding:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{transition:none!important}.roll button:hover,.work:hover img{transform:none}}

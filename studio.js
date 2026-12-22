@@ -2,6 +2,7 @@
   const form = document.getElementById('request-form');
   if (!form) return;
   const status = form.querySelector('.form__status');
+  form.noValidate = true; // the messages below replace the browser's own
 
   const messages = {
     name: 'Enter your name.',
@@ -73,7 +74,9 @@
     }
 
     const button = form.querySelector('button[type="submit"]');
+    const label = button.textContent;
     button.disabled = true;
+    button.textContent = 'Sending…';
     fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
       .then((r) => r.json().then((j) => ({ ok: r.ok && String(j.success) === 'true' })))
       .then((r) => {
@@ -85,7 +88,7 @@
         }
       })
       .catch(() => { status.textContent = 'That didn’t go through. Please try again, or email quickframe-ads@foundable.app.'; })
-      .finally(() => { button.disabled = false; status.focus(); });
+      .finally(() => { button.disabled = false; button.textContent = label; status.focus(); });
   });
 })();
 
@@ -100,6 +103,12 @@ const fine = matchMedia('(hover:hover) and (pointer:fine)');
 const single = matchMedia('(max-width:620px), (max-height:500px)');
 let hero = 0, current = 0, collection = works, galleryTake = 0;
 
+// Every ad exists at 1080 and 720 wide; the browser picks the one it needs.
+function setAd(img, file) {
+  img.srcset = file.replace('.webp','-720.webp')+' 720w, '+file+' 1080w';
+  img.src = file;
+}
+const fileOf = (item, take) => (take ? item : item.querySelector('img')).getAttribute(take ? 'href' : 'src');
 function animate(el, frames, duration=350) {
   if (!reduced.matches) el.animate(frames,{duration,easing:'cubic-bezier(.2,.7,.2,1)'});
 }
@@ -107,9 +116,10 @@ function selectButton(buttons, index) {
   buttons.forEach((button,i)=>button.setAttribute('aria-pressed',i===index));
 }
 
-// The thumbnails and both gallery views share the same five campaigns.
+// The thumbnails and both gallery views share the same campaigns.
 works.forEach((item,i)=>{
-  const button = document.createElement('button'), thumb = item.querySelector('img').cloneNode();
+  const button = document.createElement('button'), thumb = new Image(96,120);
+  thumb.src = fileOf(item,0).replace('.webp','-thumb.webp');
   thumb.alt = '';
   button.setAttribute('aria-label','Show '+titleOf(item));
   button.setAttribute('aria-pressed',i===0);
@@ -118,7 +128,8 @@ works.forEach((item,i)=>{
   $('.roll').append(button);
   const alt = new Image();
   alt.loading='lazy';
-  alt.src=item.href;
+  alt.sizes=item.querySelector('img').sizes;
+  setAd(alt,fileOf(item,1));
   alt.alt=item.dataset.second;
   alt.setAttribute('aria-hidden','true');
   item.querySelector('.print').append(alt);
@@ -128,8 +139,8 @@ function feature(index) {
   if(!direction) return;
   hero = (index + works.length) % works.length;
   const item = works[hero], title = titleOf(item);
-  $('#behind').src = item.href;
-  $('#front img').src = item.querySelector('img').src;
+  setAd($('#behind'),fileOf(item,1));
+  setAd($('#front img'),fileOf(item,0));
   $('#front img').alt = item.querySelector('img').alt;
   $('#front').setAttribute('aria-label','View both ads for '+title);
   $('#count').textContent = title+', '+(hero+1)+' of '+works.length;
@@ -243,7 +254,7 @@ views.forEach((btn,i)=>btn.onclick=()=>{
 all('.player').forEach(player=>{
   const video=player.querySelector('video'), play=player.querySelector('button');
   video.controls=false;
-  play.onclick=()=>{video.controls=true; video.play().catch(()=>{play.hidden=true});};
+  play.onclick=()=>{video.controls=true; video.focus({preventScroll:true}); video.play().catch(()=>{play.hidden=true});};
   video.onplay=()=>{
     play.hidden=true;
     all('video').forEach(v=>{if (v!==video) v.pause()});

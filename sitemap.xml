@@ -3,10 +3,10 @@
   <url>
     <loc>https://zakuthussein-max.github.io/quickframe-ads/</loc>
     <image:image>
-      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/coffee.webp</image:loc>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/soda.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/coffee-studio.webp</image:loc>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/soda-studio.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://zakuthussein-max.github.io/quickframe-ads/perfume.webp</image:loc>
@@ -21,16 +21,34 @@
       <image:loc>https://zakuthussein-max.github.io/quickframe-ads/bottle-studio.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/mouse.webp</image:loc>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/speaker.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/mouse-studio.webp</image:loc>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/speaker-studio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/coffee.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/coffee-studio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/suncream.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/suncream-studio.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://zakuthussein-max.github.io/quickframe-ads/serum.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://zakuthussein-max.github.io/quickframe-ads/serum-studio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/mouse.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://zakuthussein-max.github.io/quickframe-ads/mouse-studio.webp</image:loc>
     </image:image>
   </url>
 </urlset>

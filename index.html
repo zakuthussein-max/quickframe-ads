@@ -13,8 +13,12 @@
   <meta property="og:title" content="QuickFrame Ads | Product photo ads and short films for online shops">
   <meta property="og:description" content="QuickFrame Ads is a UK studio creating product photo ads and short films for small online shops. Browse the portfolio and request a free mockup.">
   <meta property="og:url" content="https://zakuthussein-max.github.io/quickframe-ads/">
-  <meta property="og:image" content="https://zakuthussein-max.github.io/quickframe-ads/coffee.webp">
-  <meta property="og:image:alt" content="Two yellow coffee cups and a croissant form a smile in a QuickFrame Ads concept.">
+  <meta property="og:image" content="https://zakuthussein-max.github.io/quickframe-ads/share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="One product. Two takes. Two different QuickFrame Ads concepts for the same blood orange soda.">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,17 +43,64 @@
           "@id": "https://zakuthussein-max.github.io/quickframe-ads/#studio"
         },
         "image": [
-          "https://zakuthussein-max.github.io/quickframe-ads/coffee.webp",
-          "https://zakuthussein-max.github.io/quickframe-ads/coffee-studio.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/soda.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/soda-studio.webp",
           "https://zakuthussein-max.github.io/quickframe-ads/perfume.webp",
           "https://zakuthussein-max.github.io/quickframe-ads/perfume-studio.webp",
           "https://zakuthussein-max.github.io/quickframe-ads/bottle.webp",
           "https://zakuthussein-max.github.io/quickframe-ads/bottle-studio.webp",
-          "https://zakuthussein-max.github.io/quickframe-ads/mouse.webp",
-          "https://zakuthussein-max.github.io/quickframe-ads/mouse-studio.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/speaker.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/speaker-studio.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/coffee.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/coffee-studio.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/suncream.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/suncream-studio.webp",
           "https://zakuthussein-max.github.io/quickframe-ads/serum.webp",
-          "https://zakuthussein-max.github.io/quickframe-ads/serum-studio.webp"
+          "https://zakuthussein-max.github.io/quickframe-ads/serum-studio.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/mouse.webp",
+          "https://zakuthussein-max.github.io/quickframe-ads/mouse-studio.webp"
         ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Freshly peeled",
+        "description": "An eight-second concept ad for a fictional blood orange soda.",
+        "thumbnailUrl": "https://zakuthussein-max.github.io/quickframe-ads/soda.webp",
+        "contentUrl": "https://zakuthussein-max.github.io/quickframe-ads/rindle.mp4",
+        "uploadDate": "2026-12-22T00:00:00+00:00",
+        "duration": "PT8S"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Coffee for two",
+        "description": "An eight-second silent concept ad for coffee.",
+        "thumbnailUrl": "https://zakuthussein-max.github.io/quickframe-ads/coffee-studio.webp",
+        "contentUrl": "https://zakuthussein-max.github.io/quickframe-ads/coffee.mp4",
+        "uploadDate": "2026-12-12T00:00:00+00:00",
+        "duration": "PT8S"
+      },
+      {
+        "@type": "VideoObject",
+        "name": "After dusk",
+        "description": "An eight-second silent concept ad for a perfume.",
+        "thumbnailUrl": "https://zakuthussein-max.github.io/quickframe-ads/perfume-studio.webp",
+        "contentUrl": "https://zakuthussein-max.github.io/quickframe-ads/perfume.mp4",
+        "uploadDate": "2026-12-12T00:00:00+00:00",
+        "duration": "PT8S"
+      },
+      {
+        "@type": "Service",
+        "name": "Two static product ads",
+        "description": "Two static ads for one product, with one round of edits. The first mockup is free.",
+        "areaServed": "GB",
+        "provider": {
+          "@id": "https://zakuthussein-max.github.io/quickframe-ads/#studio"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "75",
+          "priceCurrency": "GBP"
+        }
       }
     ]
   }
@@ -59,8 +110,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Rethink+Sans:wght@700&display=swap">
-  <link rel="stylesheet" href="studio.css?v=3">
-  <script src="studio.js?v=3" defer></script>
+  <link rel="stylesheet" href="studio.css?v=4">
+  <script src="studio.js?v=4" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -82,10 +133,10 @@
     </div>
     <div class="showcase" role="region" aria-label="Featured products" aria-roledescription="carousel">
       <div class="deck">
-        <img id="behind" src="coffee-studio.webp" alt="">
-        <button id="front" aria-label="View both coffee ads"><img src="coffee.webp" alt="Two yellow cups and a croissant smile" fetchpriority="high"></button>
+        <img id="behind" src="soda-studio.webp" srcset="soda-studio-720.webp 720w, soda-studio.webp 1080w" sizes="(max-width:800px) min(57vw,309px), 27vw" width="1080" height="1350" alt="">
+        <button id="front" aria-label="View both ads for Blood orange soda"><img src="soda.webp" srcset="soda-720.webp 720w, soda.webp 1080w" sizes="(max-width:800px) min(57vw,309px), 27vw" width="1080" height="1350" alt="A red Rindle can stepping out of a long curl of orange peel. Freshly peeled." fetchpriority="high"></button>
       </div>
-      <div class="controls"><button class="circle prev" aria-label="Previous product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><div class="roll" role="group" aria-label="Choose a product"></div><span class="visually-hidden" id="count" aria-live="polite">Coffee, 1 of 5</span><button class="circle next" aria-label="Next product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
+      <div class="controls"><button class="circle prev" aria-label="Previous product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3M11 4L3 12L11 20"/></svg></button><div class="roll" role="group" aria-label="Choose a product"></div><span id="count" aria-live="polite">Blood orange soda, 1 of 8</span><button class="circle next" aria-label="Next product"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21M13 4L21 12L13 20"/></svg></button></div>
     </div>
   </section>
   <section id="concepts" class="wrap block">
@@ -100,25 +151,37 @@
     </div>
     </div>
     <div class="works">
-      <a class="work" href="coffee-studio.webp" data-category="Food &amp; drink" data-second="Espresso pouring into a yellow cup. Start something good.">
-        <div class="print"><img src="coffee.webp" loading="lazy" alt="Two coffees and a croissant form a smile. Start something good."></div>
-        <div class="caption"><strong>Coffee</strong><small>Food &amp; drink</small></div>
+      <a class="work" href="soda-studio.webp" data-category="Food &amp; drink" data-second="The can on top of a stack of oranges, in place of the last fruit. Freshly peeled.">
+        <div class="print"><img src="soda.webp" srcset="soda-720.webp 720w, soda.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="A red Rindle can stepping out of a long curl of orange peel. Freshly peeled."></div>
+        <div class="caption"><strong>Blood orange soda</strong><small>Food &amp; drink</small></div>
       </a>
       <a class="work" href="perfume-studio.webp" data-category="Beauty" data-second="Light through glass. Leave an impression.">
-        <div class="print"><img src="perfume.webp" loading="lazy" alt="Amber perfume framed by the moon. Leave an impression."></div>
+        <div class="print"><img src="perfume.webp" srcset="perfume-720.webp 720w, perfume.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="Amber perfume framed by the moon. Leave an impression."></div>
         <div class="caption"><strong>Perfume</strong><small>Beauty</small></div>
       </a>
       <a class="work" href="bottle-studio.webp" data-category="Outdoors" data-second="Bottle amid splashing water. Take the long way.">
-        <div class="print"><img src="bottle.webp" loading="lazy" alt="A bottle above a mountain trail. Take the long way."></div>
+        <div class="print"><img src="bottle.webp" srcset="bottle-720.webp 720w, bottle.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="A bottle above a mountain trail. Take the long way."></div>
         <div class="caption"><strong>Water bottle</strong><small>Outdoors</small></div>
       </a>
-      <a class="work" href="mouse-studio.webp" data-category="Tech" data-second="A cursor shadow on orange. Make your move.">
-        <div class="print"><img src="mouse.webp" loading="lazy" alt="A mouse on a sunlit desk. Make your move."></div>
-        <div class="caption"><strong>Wireless mouse</strong><small>Tech</small></div>
+      <a class="work" href="speaker-studio.webp" data-category="Tech" data-second="The speaker riding a paper-cut sea of orange waves. Make waves.">
+        <div class="print"><img src="speaker.webp" srcset="speaker-720.webp 720w, speaker.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="A blue Oomba speaker sending ripples through a wall of pink pins. Make waves."></div>
+        <div class="caption"><strong>Wireless speaker</strong><small>Tech</small></div>
+      </a>
+      <a class="work" href="coffee-studio.webp" data-category="Food &amp; drink" data-second="Espresso pouring into a yellow cup. Start something good.">
+        <div class="print"><img src="coffee.webp" srcset="coffee-720.webp 720w, coffee.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="Two coffees and a croissant form a smile. Start something good."></div>
+        <div class="caption"><strong>Coffee</strong><small>Food &amp; drink</small></div>
+      </a>
+      <a class="work" href="suncream-studio.webp" data-category="Outdoors" data-second="The tube sunbathing in a striped deckchair. Bring your own shade.">
+        <div class="print"><img src="suncream.webp" srcset="suncream-720.webp 720w, suncream.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="A Brollo sun cream tube on sand, casting the shadow of a parasol. Bring your own shade."></div>
+        <div class="caption"><strong>Sun cream</strong><small>Outdoors</small></div>
       </a>
       <a class="work" href="serum-studio.webp" data-category="Beauty" data-second="Green serum on glass. Glow at your own pace.">
-        <div class="print"><img src="serum.webp" loading="lazy" alt="A drop of serum on a cheek. Glow at your own pace."></div>
+        <div class="print"><img src="serum.webp" srcset="serum-720.webp 720w, serum.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="A drop of serum on a cheek. Glow at your own pace."></div>
         <div class="caption"><strong>Face serum</strong><small>Beauty</small></div>
+      </a>
+      <a class="work" href="mouse-studio.webp" data-category="Tech" data-second="A cursor shadow on orange. Make your move.">
+        <div class="print"><img src="mouse.webp" srcset="mouse-720.webp 720w, mouse.webp 1080w" sizes="(max-width:620px) 91vw, (max-width:1000px) 45vw, 29vw" width="1080" height="1350" loading="lazy" alt="A mouse on a sunlit desk. Make your move."></div>
+        <div class="caption"><strong>Wireless mouse</strong><small>Tech</small></div>
       </a>
       <a class="pitch" href="#request"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></span><h3>What would<br>yours look like?</h3><u>Request a free mockup</u></a>
     </div>
@@ -133,17 +196,21 @@
   </section>
   <section id="motion"><div class="wrap films block">
     <div><h2>Short films</h2>
-      <p>A morning coffee and a perfume after dark. See how each ad plays out in eight seconds.</p>
-      <a class="line" href="mailto:quickframe-ads@foundable.app?subject=Motion%20ad%20enquiry">Ask about video pricing <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a>
+      <div><p>A soda you can peel, a morning coffee and a perfume after dark. Each one plays out in eight seconds.</p>
+      <a class="line" href="mailto:quickframe-ads@foundable.app?subject=Motion%20ad%20enquiry">Ask about video pricing <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a></div>
     </div>
     <figure><div class="player">
-      <video controls playsinline preload="none" poster="coffee-studio.webp" aria-label="Coffee for two, silent product ad" src="coffee.mp4"></video>
-      <button class="play" aria-label="Play Coffee for two"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z"/></svg></button>
-    </div><figcaption>Coffee for two<small>00:08</small></figcaption></figure>
+      <video controls playsinline preload="none" poster="soda-720.webp" width="720" height="900" aria-label="Freshly peeled, blood orange soda ad with music and sound effects, no speech" src="rindle.mp4"></video>
+      <button class="play" aria-label="Play Freshly peeled, with sound"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z"/></svg></button>
+    </div><figcaption>Freshly peeled<small>00:08, sound on</small></figcaption></figure>
     <figure><div class="player">
-      <video controls playsinline preload="none" poster="perfume-studio.webp" aria-label="After dusk, silent product ad" src="perfume.mp4"></video>
+      <video controls playsinline preload="none" poster="coffee-studio-720.webp" width="720" height="900" aria-label="Coffee for two, silent product ad" src="coffee.mp4"></video>
+      <button class="play" aria-label="Play Coffee for two"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z"/></svg></button>
+    </div><figcaption>Coffee for two<small>00:08, silent</small></figcaption></figure>
+    <figure><div class="player">
+      <video controls playsinline preload="none" poster="perfume-studio-720.webp" width="720" height="900" aria-label="After dusk, silent product ad" src="perfume.mp4"></video>
       <button class="play" aria-label="Play After dusk"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3L21 12L6 21Z"/></svg></button>
-    </div><figcaption>After dusk<small>00:08</small></figcaption></figure>
+    </div><figcaption>After dusk<small>00:08, silent</small></figcaption></figure>
   </div></section>
   <section class="wrap block split" id="price">
     <div><h2>Two photo ads<br>for <span>£75</span></h2><a class="btn" href="#request">Start with a free mockup <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M5 5H19V19"/></svg></a></div>
@@ -164,7 +231,7 @@
   </section>
   <section id="request"><div class="wrap block split">
     <div><h2>Show us your<br>product.</h2><p>Get a free mockup by email. No card or commitment required.</p></div>
-    <form class="form" id="request-form" data-endpoint="https://formsubmit.co/ajax/quickframe-ads@foundable.app" novalidate>
+    <form class="form" id="request-form" action="https://formsubmit.co/quickframe-ads@foundable.app" method="post" data-endpoint="https://formsubmit.co/ajax/quickframe-ads@foundable.app">
             <input type="hidden" name="_subject" value="New free mockup request (QuickFrame Ads)">
             <input type="hidden" name="_template" value="table">
             <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
